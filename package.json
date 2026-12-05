@@ -1,12 +1,16 @@
 {
   "name": "@guifilho02/meu-pacote-cd",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Projeto exemplo com entrega contínua no NPM via GitHub Actions",
   "main": "index.js",
   "scripts": {
     "test": "node --test"
   },
-  "keywords": ["exemplo", "ci-cd", "npm"],
+  "keywords": [
+    "exemplo",
+    "ci-cd",
+    "npm"
+  ],
   "author": "Guilherme Filho",
   "license": "ISC"
 }
