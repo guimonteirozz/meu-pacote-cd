@@ -1,6 +1,6 @@
 {
   "name": "@guifilho02/meu-pacote-cd",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Projeto exemplo com entrega contínua no NPM via GitHub Actions",
   "main": "index.js",
   "scripts": {
